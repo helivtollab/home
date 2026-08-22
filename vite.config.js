@@ -2,7 +2,7 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: process.env.GITHUB_PAGES === "true" ? "/abhish_web/" : "/",
+  base: process.env.GITHUB_PAGES === "true" ? "/home/" : "/",
   cacheDir: ".vite-cache-local",
   plugins: [react()],
 });
